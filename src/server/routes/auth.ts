@@ -52,7 +52,7 @@ authRoutes.post("/login", async (c) => {
       400
     );
   }
-
+  // mã hóa
   const secret = c.env?.SESSION_SECRET || "smh-default-dev-secret-at-least-32-chars";
   const exp = Date.now() + 7 * 24 * 60 * 60 * 1000; // 7 ngày
 
